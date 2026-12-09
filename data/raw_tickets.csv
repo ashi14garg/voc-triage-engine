@@ -1,0 +1,31 @@
+Ticket_ID,Date,Channel,Client_tier,Overall Feedback,Feedback_text
+TCK-001,16-11-2026,Helpdesk,Corporate,4,"The service team is responsive, but we would appreciate more proactive updates whenever a request is being processed."
+TCK-002,16-11-2026,Helpdesk,Mid-Market,2,The current product offering does not fully meet our business requirements. We would appreciate more flexibility in the available options.
+TCK-003,09-11-2026,Helpdesk,Mid-Market,4,"Excellent service experience so far. The overall process has been smooth, and we appreciate the team's proactive communication."
+TCK-004,17-11-2026,Client Portal,Corporate,5,We are extremely happy with the services provided by the bank. The team is always approachable and quick to resolve our queries.
+TCK-005,17-11-2026,RM/RA,Mid-Market,3,The charges applicable to certain banking products are relatively high compared to what we receive in return.
+TCK-006,10-11-2026,RM/RA,Mid-Market,5,"The banking portal is useful, although certain features could be made more intuitive and easier to navigate."
+TCK-007,18-11-2026,Email,Mid-Market,2,We have to follow up multiple times before receiving a response from the concerned team. This is becoming frustrating.
+TCK-008,18-11-2026,Email,Corporate,3,The processing time for international fund transfers has been longer than expected. This is affecting our business operations.
+TCK-009,11-11-2026,Email,Mid-Market,3,Account-related requests are taking considerably longer to process. The bank should work on improving its turnaround time.
+TCK-010,19-11-2026,Email,Mid-Market,1,The online banking platform lacks some functionalities that would make our day-to-day operations easier.
+TCK-011,19-11-2026,RM/RA,Corporate,2,"Our relationship manager is helpful, but operational queries sometimes remain unattended for extended periods."
+TCK-012,12-11-2026,RM/RA,Corporate,1,"We submitted all the required documents, but the request was returned for additional information after several days. This could have been communicated upfront."
+TCK-013,20-11-2026,Helpdesk,Corporate,5,"The overall experience is good, but the documentation requirements for certain transactions could be simplified."
+TCK-014,20-11-2026,Client Portal,Corporate,5,The relationship manager has been very supportive and ensures all our requirements are addressed without unnecessary follow-ups.
+TCK-015,13-11-2026,Helpdesk,Mid-Market,3,"There have been repeated delays in processing our trade transactions, resulting in unnecessary follow-ups and inconvenience."
+TCK-016,23-11-2026,Client Portal,Corporate,2,We have noticed inconsistencies in the information shared by different representatives of the bank.
+TCK-017,23-11-2026,Email,Enterprise,3,We would like the bank to introduce more customised solutions instead of following a standard approach for all clients.
+TCK-018,14-11-2026,Email,Corporate,5,The bank has consistently delivered on its commitments. We are particularly happy with the turnaround time for our requests.
+TCK-019,24-11-2026,Client Portal,Mid-Market,2,There seems to be a lack of coordination between different departments. We often have to explain the same issue to multiple people.
+TCK-020,24-11-2026,Helpdesk,Mid-Market,4,"We are happy with the relationship management support. However, having a dedicated point of contact for operational queries would improve the experience."
+TCK-021,09-11-2026,Client Portal,Mid-Market,3,The approval process involves too many steps and takes longer than expected. We would appreciate a more streamlined process.
+TCK-022,25-11-2026,Helpdesk,Corporate,2,We have experienced issues with the transaction reporting feature. The reports are not always available in the required format.
+TCK-023,25-11-2026,Email,Corporate,2,We are disappointed with the overall turnaround time. Even routine requests require multiple escalations before they are completed.
+TCK-024,10-11-2026,Client Portal,Corporate,1,"We expect better communication from the bank, particularly when there are service disruptions or changes in processes."
+TCK-025,26-11-2026,RM/RA,Enterprise,4,Most of our requests are handled efficiently. There is still some scope to improve the consistency of service across different teams.
+TCK-026,26-11-2026,RM/RA,Corporate,5,The digital banking services have made our transactions much easier. The platform is convenient and user-friendly.
+TCK-027,11-11-2026,Helpdesk,Enterprise,5,Appreciate the team's efforts in ensuring timely processing of our transactions. Keep up the good work!
+TCK-028,27-11-2026,Email,Mid-Market,5,"Overall, we are satisfied with the services. However, it would be helpful if transaction confirmations were shared more promptly."
+TCK-029,27-11-2026,Email,Corporate,1,The customer service team is polite but does not always provide clear resolutions to the issues raised.
+TCK-030,12-11-2026,Email,Corporate,2,"The product features were explained differently during onboarding, and the actual functionality does not completely match our expectations."

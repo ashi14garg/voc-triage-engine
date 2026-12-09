@@ -1,0 +1,21 @@
+ticket_id,feedback_text,expected_category,expected_urgency,expected_sentiment
+EVAL-01,"Our outward wire of $450,000 has been stuck in 'Pending Compliance Review' for 72 hours and our supplier is threatening to halt shipments today.",Settlement Delay,High,Negative
+EVAL-02,Just wanted to say the new bulk beneficiary upload saved our treasury team at least two hours this morning!,General Inquiry,Low,Positive
+EVAL-03,"When I export the monthly FX reconciliation report to CSV, it strips the leading zeros off all beneficiary account numbers, corrupting our ERP import.",Reporting & Export Bug,High,Negative
+EVAL-04,"Oh great, another Friday afternoon where the payment approval screen spins for four minutes before timing out. Love working overtime because of this.",Portal Latency,High,Negative
+EVAL-05,Could you share the cut-off timings for same-day EUR cross-border transfers ahead of next week's bank holiday?,General Inquiry,Low,Neutral
+EVAL-06,"We uploaded our updated board resolution and signatory passport copies four days ago, and our new subsidiary account is still frozen.",Onboarding/KYC,High,Negative
+EVAL-07,"The dashboard charts load super fast now, though the PDF download button at the bottom right seems slightly misaligned on smaller laptop screens.",Reporting & Export Bug,Low,Positive
+EVAL-08,"Minor issue: the audit trail PDF shows timestamps in UTC instead of local IST, which makes our weekly internal sign-off slightly slower.",Reporting & Export Bug,Medium,Neutral
+EVAL-09,Please cancel our scheduled maintenance alert notifications for the staging sandbox—we no longer need them.,General Inquiry,Low,Neutral
+EVAL-10,"We submitted an urgent statutory tax remittance before the 2 PM cut-off, but the debit advice hasn't generated and penalties start tomorrow morning.",Settlement Delay,High,Negative
+EVAL-11,Search filters on the historical transaction page take 25–30 seconds to refresh whenever we filter by date range.,Portal Latency,Medium,Negative
+EVAL-12,"Our RM mentioned we need to re-verify our UBO declaration before month-end, but the upload link in the portal throws a 404 error.",Onboarding/KYC,Medium,Negative
+EVAL-13,"Thank you for resolving yesterday's settlement query quickly; however, we still cannot download the MT103 confirmation slip from the portal.",Reporting & Export Bug,Medium,Neutral
+EVAL-14,Is there a way to grant read-only reporting access to our external auditors without giving them payment initiation rights?,General Inquiry,Low,Neutral
+EVAL-15,Three high-value vendor payouts approved at 10 AM are still showing 'Queued' at 5 PM with zero status explanation.,Settlement Delay,High,Negative
+EVAL-16,The mobile approval app logs me out every 90 seconds while I am reviewing multi-line invoice batches.,Portal Latency,Medium,Negative
+EVAL-17,"Hi team, kindly check why our newly onboarded INR collection virtual accounts are rejecting incoming NEFT credits from two clients.",Onboarding/KYC,High,Negative
+EVAL-18,"The scheduled Monday morning balance report arrived 3 hours late today, though all numbers inside were accurate.",Reporting & Export Bug,Low,Neutral
+EVAL-19,"Your portal is fine when it works, which unfortunately hasn't been the case since Tuesday's release—pages freeze constantly during peak hours.",Portal Latency,High,Negative
+EVAL-20,We need a formal balance confirmation letter on bank letterhead for our annual statutory audit due in ten days.,General Inquiry,Medium,Neutral
